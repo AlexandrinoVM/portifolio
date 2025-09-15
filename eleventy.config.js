@@ -1,5 +1,6 @@
 export default function(eleventyConfig){
     //eleventyConfig.addPassthroughCopy("src/sections");
+    eleventyConfig.addPassthroughCopy("src/js");
     return {
         dir:{
             input: "src",

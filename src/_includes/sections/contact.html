@@ -1,4 +1,66 @@
 <section>
     <h1>contact</h1>
-    <p>contact me</p>
+ <!-- Social links: LinkedIn, GitHub e Email (SVGs inline) -->
+<div style="display:none;" class="social-links" aria-label="Links de contato de Vinícius">
+  <!-- LinkedIn -->
+  <a class="social-link" href="https://www.linkedin.com/in/vinicius-alexandrino-de-moraes-94b14b220/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn de Vinícius" title="LinkedIn">
+    <!-- LinkedIn SVG -->
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+      <rect x="2" y="2" width="20" height="20" rx="3" stroke="currentColor" stroke-width="1.2" fill="none"/>
+      <path d="M6.75 10.5V18M6.75 8.25a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zM11.25 12.75v5.25M11.25 8.25v1.5c0 .828.672 1.5 1.5 1.5h.75c.828 0 1.5-.672 1.5-1.5V8.25" stroke="currentColor" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </a>
+
+  <!-- GitHub -->
+  <a class="social-link" href="https://github.com/AlexandrinoVM" target="_blank" rel="noopener noreferrer" aria-label="GitHub de Vinícius" title="GitHub">
+    <!-- GitHub SVG -->
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+      <path d="M12 .5C5.73.5.75 5.48.75 11.75c0 4.9 3.16 9.06 7.55 10.53.55.1.75-.24.75-.53v-1.86c-3.07.67-3.72-1.48-3.72-1.48-.5-1.26-1.22-1.6-1.22-1.6-.99-.68.08-.67.08-.67 1.1.08 1.68 1.13 1.68 1.13.98 1.67 2.57 1.19 3.2.91.1-.7.38-1.19.69-1.46-2.45-.28-5.03-1.22-5.03-5.44 0-1.2.43-2.18 1.13-2.95-.11-.28-.49-1.42.11-2.96 0 0 .92-.3 3.02 1.13a10.4 10.4 0 0 1 5.5 0c2.1-1.43 3.02-1.13 3.02-1.13.6 1.54.22 2.68.11 2.96.7.77 1.13 1.75 1.13 2.95 0 4.23-2.59 5.15-5.05 5.43.39.34.73 1 .73 2.04v3.02c0 .29.2.64.76.53C19.09 20.81 22.25 16.65 22.25 11.75 22.25 5.48 17.27.5 12 .5z" fill="currentColor"/>
+    </svg>
+  </a>
+
+  <!-- Email -->
+  <a class="social-link" href="mailto:vinicius.moraes2@outlook.com?subject=Contato%20pelo%20portifolio" aria-label="Enviar email para Vinícius" title="E-mail">
+    <!-- Envelope SVG -->
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+      <path d="M3 6.5h18v11a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1v-11z" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+      <path d="M21 6.5l-9 6-9-6" stroke="currentColor" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    </svg>
+  </a>
+</div>
+
+<style>
+  .social-links {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+  }
+
+  .social-link {
+    display: inline-flex;
+    width: 44px;
+    height: 44px;
+    border-radius: 8px;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: transform 120ms ease, background-color 120ms ease;
+    color: inherit; /* herda cor do texto; controle com .social-links { color: #... } */
+  }
+
+  .social-link:hover,
+  .social-link:focus {
+    transform: translateY(-3px);
+    outline: none;
+  }
+
+  .social-links { color: #0f172a; } /* exemplo: texto escuro */
+  .social-link[title="LinkedIn"] { color: #0A66C2; }
+  .social-link[title="GitHub"] { color: #111827; }
+  .social-link[title="E-mail"] { color: #6B7280; }
+  @media (max-width: 480px) {
+    .social-links { gap: 10px; }
+    .social-link { width: 40px; height: 40px; }
+  }
+</style>
 </section>
